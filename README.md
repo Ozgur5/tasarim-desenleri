@@ -2,7 +2,7 @@
 
 **Ders:** TBP3002 – İnternet Programcılığı  
 **Hazırlayan:** Özgür Aslan (2500004284)  
-**Kurum:** İstanbul Kültür Üniversitesi – Bilgisayar Programcılığı Programı  
+**Kurum:** İstanbul Kültür Üniversitesi – Bilgisayar Programcılığı  
 
 ## Proje Hakkında
 Bu proje; Nesne Yönelimli Programlama (OOP) tasarım desenlerinin (Design Patterns) **Laravel 12** çatısı altında birlikte nasıl çalıştığını göstermek amacıyla geliştirilmiş bir **Sipariş ve Ödeme Yönetim Sistemi** uygulamasıdır.
